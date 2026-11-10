@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "model": "dinov2_vits14",
+    "descriptor": "L2-normalized CLS token",
+    "frozen": true,
+    "dinov2_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "image_size_hw": [
+      294,
+      518
+    ],
+    "split": "val",
+    "pair_csv_sha256": "3b6f7102fd8359b9da5afe1fc0cd84b0fb96fc12c871e2fdcd06eb7dbee52712",
+    "pair_count": 406,
+    "condition_counts": {
+      "fog": 100,
+      "night": 106,
+      "rain": 100,
+      "snow": 100
+    },
+    "torch_version": "2.0.1+cu118",
+    "device": "cuda",
+    "metric": "team evaluate(): paired-index recall; macro-average across conditions"
+  },
+  "results": {
+    "per_condition_gallery": {
+      "fog": {
+        "R@1": 75.99999904632568,
+        "R@5": 92.00000166893005
+      },
+      "night": {
+        "R@1": 53.773581981658936,
+        "R@5": 82.07547068595886
+      },
+      "rain": {
+        "R@1": 75.99999904632568,
+        "R@5": 88.99999856948853
+      },
+      "snow": {
+        "R@1": 43.00000071525574,
+        "R@5": 68.99999976158142
+      },
+      "mean": {
+        "R@1": 62.19339519739151,
+        "R@5": 83.01886767148972
+      }
+    },
+    "global_gallery": {
+      "fog": {
+        "R@1": 51.99999809265137,
+        "R@5": 77.99999713897705
+      },
+      "night": {
+        "R@1": 39.62264060974121,
+        "R@5": 71.69811129570007
+      },
+      "rain": {
+        "R@1": 70.99999785423279,
+        "R@5": 85.00000238418579
+      },
+      "snow": {
+        "R@1": 36.000001430511475,
+        "R@5": 56.00000023841858
+      },
+      "mean": {
+        "R@1": 49.65565949678421,
+        "R@5": 72.67452776432037
+      }
+    }
+  }
+}
