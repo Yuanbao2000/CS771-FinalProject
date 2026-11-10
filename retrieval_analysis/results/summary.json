@@ -1,0 +1,178 @@
+{
+  "n": 406,
+  "counts": {
+    "both": 101,
+    "dino_only": 100,
+    "neither": 165,
+    "resnet_only": 40
+  },
+  "weather_counts": {
+    "fog": {
+      "both": 21,
+      "dino_only": 31,
+      "neither": 34,
+      "resnet_only": 14
+    },
+    "night": {
+      "neither": 55,
+      "dino_only": 30,
+      "resnet_only": 9,
+      "both": 12
+    },
+    "rain": {
+      "both": 48,
+      "resnet_only": 8,
+      "dino_only": 23,
+      "neither": 21
+    },
+    "snow": {
+      "neither": 55,
+      "resnet_only": 9,
+      "both": 20,
+      "dino_only": 16
+    }
+  },
+  "top1_error_sources": {
+    "resnet": {
+      "other_condition": 132,
+      "same_recording": 87,
+      "same_condition": 46
+    },
+    "dinov2": {
+      "other_condition": 131,
+      "same_recording": 47,
+      "same_condition": 27
+    }
+  },
+  "micro_recall_at_k": {
+    "resnet": {
+      "1": 34.72906403940887,
+      "5": 57.389162561576356,
+      "10": 65.27093596059113,
+      "20": 74.38423645320196,
+      "50": 84.72906403940887,
+      "100": 92.11822660098522
+    },
+    "dinov2": {
+      "1": 49.50738916256157,
+      "5": 72.66009852216749,
+      "10": 82.01970443349754,
+      "20": 86.69950738916256,
+      "50": 93.8423645320197,
+      "100": 97.04433497536945
+    }
+  },
+  "example_selection": "Two pages each include one query per outcome and each weather exactly once; top-1 ties excluded; assignment and query selection use SHA-256 with seed 771.",
+  "gallery_slots": 406,
+  "byte_distinct_gallery_images": 405,
+  "duplicate_reference_path_groups": [
+    [
+      "snow/val_ref/GOPR0604/GOPR0604_frame_000393_rgb_ref_anon.png",
+      "snow/val_ref/GOPR0604/GOPR0604_frame_000413_rgb_ref_anon.png"
+    ]
+  ],
+  "ties": {
+    "resnet": {
+      "top1_score_tied_queries": 1,
+      "paired_tied_for_top1_queries": 1
+    },
+    "dinov2": {
+      "top1_score_tied_queries": 0,
+      "paired_tied_for_top1_queries": 0
+    }
+  },
+  "metrics": {
+    "resnet": {
+      "global_gallery": {
+        "fog": {
+          "R@1": 35.0,
+          "R@5": 64.0
+        },
+        "night": {
+          "R@1": 19.81132075471698,
+          "R@5": 44.339622641509436
+        },
+        "rain": {
+          "R@1": 56.0,
+          "R@5": 73.0
+        },
+        "snow": {
+          "R@1": 29.0,
+          "R@5": 49.0
+        },
+        "mean": {
+          "R@1": 34.95283018867924,
+          "R@5": 57.58490566037736
+        }
+      },
+      "per_condition_gallery": {
+        "fog": {
+          "R@1": 51.99999809265137,
+          "R@5": 75.0
+        },
+        "night": {
+          "R@1": 19.811320304870605,
+          "R@5": 47.16981053352356
+        },
+        "rain": {
+          "R@1": 62.00000047683716,
+          "R@5": 83.99999737739563
+        },
+        "snow": {
+          "R@1": 41.999998688697815,
+          "R@5": 62.00000047683716
+        },
+        "mean": {
+          "R@1": 43.95282939076424,
+          "R@5": 67.04245209693909
+        }
+      }
+    },
+    "dinov2": {
+      "global_gallery": {
+        "fog": {
+          "R@1": 52.0,
+          "R@5": 78.0
+        },
+        "night": {
+          "R@1": 39.62264150943396,
+          "R@5": 71.69811320754717
+        },
+        "rain": {
+          "R@1": 71.0,
+          "R@5": 85.0
+        },
+        "snow": {
+          "R@1": 36.0,
+          "R@5": 56.0
+        },
+        "mean": {
+          "R@1": 49.65566037735849,
+          "R@5": 72.6745283018868
+        }
+      },
+      "per_condition_gallery": {
+        "fog": {
+          "R@1": 75.99999904632568,
+          "R@5": 92.00000166893005
+        },
+        "night": {
+          "R@1": 53.773581981658936,
+          "R@5": 82.07547068595886
+        },
+        "rain": {
+          "R@1": 75.99999904632568,
+          "R@5": 88.99999856948853
+        },
+        "snow": {
+          "R@1": 43.00000071525574,
+          "R@5": 68.99999976158142
+        },
+        "mean": {
+          "R@1": 62.19339519739151,
+          "R@5": 83.01886767148972
+        }
+      }
+    }
+  }
+}
