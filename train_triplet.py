@@ -1,4 +1,4 @@
-"""Fine-tune ResNet-50 + GeM with a triplet loss (RGB-only): the proposal's main baseline.
+"""Fine-tune ResNet-50 + GeM with a triplet loss on RGB or Canny edges.
 
 Training data : split 'train' (1600 adverse/normal pairs).
 Monitoring    : split 'val' (same Recall@1/@5 protocol as eval_baseline.py).
@@ -13,6 +13,7 @@ The loss is applied in both directions (adverse->normal and normal->adverse).
 
 Usage:
     python3 train_triplet.py --root ~/data/rgb_anon --pairs pairs.csv
+    python3 train_triplet.py --root ~/data/rgb_anon --pairs pairs.csv --input canny
 Needs eval_baseline.py in the same folder.
 """
 import argparse
@@ -20,6 +21,7 @@ import csv
 import json
 import random
 import time
+from functools import partial
 from pathlib import Path
 
 import torch
@@ -35,15 +37,20 @@ MEAN, STD = [0.485, 0.456, 0.406], [0.229, 0.224, 0.225]
 
 
 class PairDataset(Dataset):
-    def __init__(self, rows, root, size):
+    def __init__(self, rows, root, size, input_transform=None):
         self.rows, self.root = rows, root
         keys = sorted({(r["condition"], r["sequence"]) for r in rows})
         self.gid = {k: i for i, k in enumerate(keys)}
         # no horizontal flips: query and ref are augmented independently,
         # and a flipped query would no longer match its unflipped ref
-        self.tf = transforms.Compose([
+        steps = [
             transforms.RandomResizedCrop(size, scale=(0.8, 1.0), ratio=(1.6, 1.95)),
             transforms.ColorJitter(0.2, 0.2, 0.2),
+        ]
+        if input_transform is not None:
+            steps.append(input_transform)
+        self.tf = transforms.Compose([
+            *steps,
             transforms.ToTensor(),
             transforms.Normalize(MEAN, STD),
         ])
@@ -74,11 +81,11 @@ def triplet_loss(fq, fr, groups, margin):
 
 
 @torch.no_grad()
-def evaluate(model, rows, root, size, bs, workers, device):
+def evaluate(model, rows, root, size, bs, workers, device, input_transform=None):
     model.eval()
     rows = sorted(rows, key=lambda r: (r["condition"], r["query"]))
-    q = extract(model, [root / r["query"] for r in rows], size, bs, workers, device)
-    r = extract(model, [root / r["ref"] for r in rows], size, bs, workers, device)
+    q = extract(model, [root / r["query"] for r in rows], size, bs, workers, device, input_transform)
+    r = extract(model, [root / r["ref"] for r in rows], size, bs, workers, device, input_transform)
     conds = [x["condition"] for x in rows]
     out = {"per_condition_gallery": {}, "global_gallery": {}}
     for c in CONDITIONS:
@@ -119,9 +126,25 @@ def main():
     ap.add_argument("--width", type=int, default=512)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--out", default="results_triplet_rgb.json")
-    ap.add_argument("--ckpt", default="checkpoints/rgb_triplet.pt")
+    ap.add_argument("--input", choices=("rgb", "canny"), default="rgb")
+    ap.add_argument("--canny-low", type=int, default=100)
+    ap.add_argument("--canny-high", type=int, default=200)
+    ap.add_argument("--out", help="default: results_triplet_<input>.json")
+    ap.add_argument("--ckpt", help="default: checkpoints/<input>_triplet.pt")
     args = ap.parse_args()
+
+    input_transform = None
+    if args.input == "canny":
+        if not 0 <= args.canny_low < args.canny_high:
+            ap.error("Canny thresholds must satisfy 0 <= --canny-low < --canny-high")
+        from canny_input import canny_rgb
+
+        input_transform = partial(
+            canny_rgb, low_threshold=args.canny_low, high_threshold=args.canny_high
+        )
+        print(f"Canny thresholds: {args.canny_low}/{args.canny_high}", flush=True)
+    out_path = args.out if args.out is not None else f"results_triplet_{args.input}.json"
+    ckpt_path = args.ckpt if args.ckpt is not None else f"checkpoints/{args.input}_triplet.pt"
 
     random.seed(args.seed)
     torch.manual_seed(args.seed)
@@ -136,7 +159,8 @@ def main():
     val_rows = [r for r in rows if r["split"] == "val"]
     print(f"train pairs: {len(train_rows)}, val pairs: {len(val_rows)}, device: {device}")
 
-    loader = DataLoader(PairDataset(train_rows, root, size), batch_size=args.bs, shuffle=True,
+    dataset = PairDataset(train_rows, root, size, input_transform)
+    loader = DataLoader(dataset, batch_size=args.bs, shuffle=True,
                         num_workers=args.workers, drop_last=True, pin_memory=True)
 
     model = Descriptor().to(device)
@@ -161,17 +185,17 @@ def main():
             scaler.update()
             total += loss.item()
             n += 1
-        res = evaluate(model, val_rows, root, size, args.bs, args.workers, device)
+        res = evaluate(model, val_rows, root, size, args.bs, args.workers, device, input_transform)
         print(f"epoch {epoch:2d}  loss {total / max(n, 1):.4f}  "
               f"GeM p {model.pool.p.item():.2f}  ({time.time() - t0:.0f}s)")
         show(res)
         history.append({"epoch": epoch, "loss": total / max(n, 1), "val": res})
 
-    Path(args.ckpt).parent.mkdir(parents=True, exist_ok=True)
-    torch.save(model.state_dict(), args.ckpt)
-    with open(args.out, "w") as f:
+    Path(ckpt_path).parent.mkdir(parents=True, exist_ok=True)
+    torch.save(model.state_dict(), ckpt_path)
+    with open(out_path, "w") as f:
         json.dump(history, f, indent=2)
-    print(f"saved last-epoch checkpoint to {args.ckpt} and history to {args.out}")
+    print(f"saved last-epoch checkpoint to {ckpt_path} and history to {out_path}")
 
 
 if __name__ == "__main__":
