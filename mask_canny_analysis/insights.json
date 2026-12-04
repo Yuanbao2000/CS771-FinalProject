@@ -1,0 +1,4796 @@
+{
+  "coverage_definition": "Within each weather, split by the maximum predicted dynamic fraction of the query or its paired reference.",
+  "comparisons": {
+    "global": {
+      "edges_without_mask": {
+        "all_queries": {
+          "R@1": {
+            "gains": 12,
+            "losses": 11,
+            "delta_pp": 0.24630541871921707
+          },
+          "R@5": {
+            "gains": 15,
+            "losses": 1,
+            "delta_pp": 3.4482758620689613
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 2,
+                "losses": 4,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -4.0000000000000036
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434778
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -2.1739130434782594
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 6.25
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 6.25
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -4.545454545454541
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454552
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 4,
+                "delta_pp": -2.8301886792452824
+              },
+              "R@5": {
+                "gains": 7,
+                "losses": 0,
+                "delta_pp": 6.6037735849056585
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 0,
+                "delta_pp": 7.547169811320764
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 0,
+                "losses": 3,
+                "delta_pp": -5.660377358490565
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 5.660377358490565
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -1.7857142857142905
+                },
+                "R@5": {
+                  "gains": 6,
+                  "losses": 0,
+                  "delta_pp": 10.71428571428572
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 3,
+                  "delta_pp": -4.0000000000000036
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 2.0000000000000018
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 1,
+                "delta_pp": 3.0000000000000027
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 1.9999999999999907
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 1,
+                  "delta_pp": 3.0303030303030387
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 5,
+                "losses": 2,
+                "delta_pp": 3.0000000000000027
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 6.000000000000005
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 5.999999999999995
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030276
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 0,
+                  "delta_pp": 13.043478260869568
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 8.695652173913038
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -14.285714285714285
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 20.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 10.000000000000009
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": 0.2924528301886804,
+          "R@5": 3.4009433962264133
+        }
+      },
+      "edges_with_mask": {
+        "all_queries": {
+          "R@1": {
+            "gains": 10,
+            "losses": 12,
+            "delta_pp": -0.49261083743842304
+          },
+          "R@5": {
+            "gains": 14,
+            "losses": 3,
+            "delta_pp": 2.7093596059113323
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 4,
+                "delta_pp": -3.0000000000000027
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -4.0000000000000036
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434778
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.125
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 1,
+                  "delta_pp": 3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -4.545454545454541
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454552
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 5,
+                "delta_pp": -3.7735849056603765
+              },
+              "R@5": {
+                "gains": 7,
+                "losses": 1,
+                "delta_pp": 5.660377358490565
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 0,
+                "delta_pp": 7.547169811320764
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 0,
+                "losses": 4,
+                "delta_pp": -7.547169811320753
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 3.7735849056603765
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -5.357142857142855
+                },
+                "R@5": {
+                  "gains": 5,
+                  "losses": 0,
+                  "delta_pp": 8.92857142857143
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 2,
+                  "delta_pp": -2.0000000000000018
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 1,
+                  "delta_pp": 1.9999999999999907
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 3.0000000000000027
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.9999999999999907
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030387
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 5,
+                "losses": 3,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 1.9999999999999907
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 4.0000000000000036
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 4.0000000000000036
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030276
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 1,
+                  "delta_pp": 8.695652173913038
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 8.695652173913038
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -14.285714285714285
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 20.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -9.999999999999998
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.4433962264150937,
+          "R@5": 2.6650943396226396
+        }
+      },
+      "mask_without_edges": {
+        "all_queries": {
+          "R@1": {
+            "gains": 3,
+            "losses": 3,
+            "delta_pp": 0.0
+          },
+          "R@5": {
+            "gains": 1,
+            "losses": 4,
+            "delta_pp": -0.7389162561576401
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.125
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 4,
+                "delta_pp": -2.8301886792452824
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 4,
+                "delta_pp": -5.660377358490565
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 1.7857142857142794
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -2.0000000000000018
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -5.999999999999995
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -10.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": 0.0,
+          "R@5": -0.7075471698113206
+        }
+      },
+      "mask_with_edges": {
+        "all_queries": {
+          "R@1": {
+            "gains": 2,
+            "losses": 5,
+            "delta_pp": -0.7389162561576401
+          },
+          "R@5": {
+            "gains": 1,
+            "losses": 7,
+            "delta_pp": -1.4778325123152691
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 2.1739130434782594
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -0.9433962264150941
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 4,
+                "delta_pp": -3.7735849056603765
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.8867924528301883
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 4,
+                "delta_pp": -7.547169811320753
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -1.785714285714285
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -1.7857142857142905
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.000000000000005
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -2.0000000000000018
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -3.9999999999999925
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -4.34782608695653
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -10.000000000000004
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -20.000000000000007
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.735849056603774,
+          "R@5": -1.4433962264150946
+        }
+      },
+      "combined_vs_rgb": {
+        "all_queries": {
+          "R@1": {
+            "gains": 10,
+            "losses": 12,
+            "delta_pp": -0.49261083743842304
+          },
+          "R@5": {
+            "gains": 14,
+            "losses": 6,
+            "delta_pp": 1.9704433497536922
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 2,
+                "losses": 4,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -4.0000000000000036
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434778
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 6.25
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 1,
+                  "delta_pp": 3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -4.545454545454541
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454552
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 5,
+                "delta_pp": -3.7735849056603765
+              },
+              "R@5": {
+                "gains": 7,
+                "losses": 4,
+                "delta_pp": 2.8301886792452824
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 0,
+                "delta_pp": 7.547169811320764
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 0,
+                "losses": 4,
+                "delta_pp": -7.547169811320753
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 4,
+                "delta_pp": -1.8867924528301883
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -3.5714285714285756
+                },
+                "R@5": {
+                  "gains": 6,
+                  "losses": 1,
+                  "delta_pp": 8.92857142857143
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 3,
+                  "delta_pp": -4.0000000000000036
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 3,
+                  "delta_pp": -4.0000000000000036
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 3.0000000000000027
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.9999999999999907
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030387
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 3,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 1.9999999999999907
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 4.0000000000000036
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030276
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 1,
+                  "delta_pp": 8.695652173913038
+                },
+                "R@5": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 8.695652173913038
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -14.285714285714285
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -9.999999999999998
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.4433962264150937,
+          "R@5": 1.9575471698113187
+        }
+      }
+    },
+    "per_condition": {
+      "edges_without_mask": {
+        "all_queries": {
+          "R@1": {
+            "gains": 14,
+            "losses": 13,
+            "delta_pp": 0.24630541871920597
+          },
+          "R@5": {
+            "gains": 10,
+            "losses": 3,
+            "delta_pp": 1.7241379310344862
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 5,
+                "delta_pp": -1.0000000000000009
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 2,
+                "losses": 3,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434789
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 4,
+                  "losses": 2,
+                  "delta_pp": 6.25
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454541
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 7,
+                "delta_pp": -2.8301886792452824
+              },
+              "R@5": {
+                "gains": 5,
+                "losses": 2,
+                "delta_pp": 2.8301886792452824
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.8867924528301883
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 2,
+                "delta_pp": 3.7735849056603765
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 3,
+                "losses": 5,
+                "delta_pp": -3.7735849056603765
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.8867924528301883
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 3,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 4,
+                  "losses": 1,
+                  "delta_pp": 5.35714285714286
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 4,
+                  "delta_pp": -6.000000000000005
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 5,
+                "losses": 1,
+                "delta_pp": 3.9999999999999925
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 4,
+                "losses": 1,
+                "delta_pp": 6.000000000000005
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 50.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 1,
+                  "delta_pp": 6.060606060606066
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.14285714285714
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": 0.2924528301886775,
+          "R@5": 1.7075471698113214
+        }
+      },
+      "edges_with_mask": {
+        "all_queries": {
+          "R@1": {
+            "gains": 11,
+            "losses": 13,
+            "delta_pp": -0.49261083743842304
+          },
+          "R@5": {
+            "gains": 11,
+            "losses": 3,
+            "delta_pp": 1.9704433497536922
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 3,
+                "losses": 5,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 1,
+                "losses": 3,
+                "delta_pp": -4.0000000000000036
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434789
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 3,
+                  "losses": 2,
+                  "delta_pp": 3.125
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454541
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 3,
+                "losses": 7,
+                "delta_pp": -3.7735849056603765
+              },
+              "R@5": {
+                "gains": 6,
+                "losses": 1,
+                "delta_pp": 4.716981132075471
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.8867924528301883
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 1,
+                "delta_pp": 5.660377358490565
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 2,
+                "losses": 5,
+                "delta_pp": -5.660377358490565
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.7735849056603765
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 4,
+                  "delta_pp": -5.35714285714286
+                },
+                "R@5": {
+                  "gains": 5,
+                  "losses": 0,
+                  "delta_pp": 8.92857142857143
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 3,
+                  "delta_pp": -2.0000000000000018
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 2.9999999999999916
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 4.0000000000000036
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 50.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030276
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 2,
+                "losses": 1,
+                "delta_pp": 1.9999999999999907
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.0303030303030276
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.14285714285714
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 20.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.44339622641509646,
+          "R@5": 1.9292452830188684
+        }
+      },
+      "mask_without_edges": {
+        "all_queries": {
+          "R@1": {
+            "gains": 3,
+            "losses": 2,
+            "delta_pp": 0.24630541871920597
+          },
+          "R@5": {
+            "gains": 0,
+            "losses": 3,
+            "delta_pp": -0.7389162561576401
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.125
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 3,
+                "delta_pp": -2.8301886792452824
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.8867924528301883
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 2,
+                "delta_pp": -3.7735849056603765
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 1.7857142857142905
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -3.57142857142857
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -2.0000000000000018
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -1.9999999999999907
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.0303030303030387
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.9999999999999907
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -10.000000000000004
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": 0.2500000000000002,
+          "R@5": -0.7075471698113206
+        }
+      },
+      "mask_with_edges": {
+        "all_queries": {
+          "R@1": {
+            "gains": 2,
+            "losses": 4,
+            "delta_pp": -0.49261083743842304
+          },
+          "R@5": {
+            "gains": 0,
+            "losses": 2,
+            "delta_pp": -0.49261083743843415
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -0.9433962264150941
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -0.9433962264150941
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.8867924528301883
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.8867924528301883
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 2,
+                  "delta_pp": -3.57142857142857
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 2.0000000000000018
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -1.9999999999999907
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -1.0000000000000009
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 0,
+                "losses": 1,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.0303030303030276
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.48584905660377375,
+          "R@5": -0.48584905660377375
+        }
+      },
+      "combined_vs_rgb": {
+        "all_queries": {
+          "R@1": {
+            "gains": 11,
+            "losses": 12,
+            "delta_pp": -0.24630541871921707
+          },
+          "R@5": {
+            "gains": 10,
+            "losses": 5,
+            "delta_pp": 1.231527093596052
+          }
+        },
+        "by_weather": {
+          "fog": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 5,
+                "delta_pp": -1.0000000000000009
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.018463135,
+              "R@1": {
+                "gains": 2,
+                "losses": 2,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.0590176065,
+              "R@1": {
+                "gains": 2,
+                "losses": 3,
+                "delta_pp": -2.0000000000000018
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0476": {
+                "pairs": 46,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 3,
+                  "delta_pp": -6.521739130434789
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010476": {
+                "pairs": 32,
+                "R@1": {
+                  "gains": 4,
+                  "losses": 2,
+                  "delta_pp": 6.25
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.125
+                }
+              },
+              "GP020475": {
+                "pairs": 22,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 4.545454545454541
+                }
+              }
+            }
+          },
+          "night": {
+            "pairs": 106,
+            "all": {
+              "R@1": {
+                "gains": 2,
+                "losses": 6,
+                "delta_pp": -3.7735849056603765
+              },
+              "R@5": {
+                "gains": 5,
+                "losses": 3,
+                "delta_pp": 1.8867924528301883
+              }
+            },
+            "low_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.012064616,
+              "R@1": {
+                "gains": 1,
+                "losses": 2,
+                "delta_pp": -1.8867924528301883
+              },
+              "R@5": {
+                "gains": 4,
+                "losses": 2,
+                "delta_pp": 3.7735849056603765
+              }
+            },
+            "high_coverage": {
+              "pairs": 53,
+              "median_fraction": 0.07371012,
+              "R@1": {
+                "gains": 1,
+                "losses": 4,
+                "delta_pp": -5.660377358490565
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0351": {
+                "pairs": 56,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 3,
+                  "delta_pp": -3.57142857142857
+                },
+                "R@5": {
+                  "gains": 4,
+                  "losses": 1,
+                  "delta_pp": 5.35714285714286
+                }
+              },
+              "GOPR0356": {
+                "pairs": 50,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 3,
+                  "delta_pp": -4.0000000000000036
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 2,
+                  "delta_pp": -1.9999999999999907
+                }
+              }
+            }
+          },
+          "rain": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 4,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 1.0000000000000009
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.027720134,
+              "R@1": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              },
+              "R@5": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.091122098,
+              "R@1": {
+                "gains": 3,
+                "losses": 0,
+                "delta_pp": 6.000000000000005
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 0,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "sequences": {
+              "GOPR0400": {
+                "pairs": 7,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0402": {
+                "pairs": 29,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 3.4482758620689724
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0571": {
+                "pairs": 2,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 50.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0572": {
+                "pairs": 13,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.692307692307687
+                }
+              },
+              "GP010400": {
+                "pairs": 6,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020402": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 2,
+                  "losses": 0,
+                  "delta_pp": 6.060606060606066
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030400": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030402": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            }
+          },
+          "snow": {
+            "pairs": 100,
+            "all": {
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 3,
+                "losses": 1,
+                "delta_pp": 2.0000000000000018
+              }
+            },
+            "low_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.03052436,
+              "R@1": {
+                "gains": 0,
+                "losses": 0,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 2,
+                "losses": 0,
+                "delta_pp": 3.9999999999999925
+              }
+            },
+            "high_coverage": {
+              "pairs": 50,
+              "median_fraction": 0.089782715,
+              "R@1": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              },
+              "R@5": {
+                "gains": 1,
+                "losses": 1,
+                "delta_pp": 0.0
+              }
+            },
+            "sequences": {
+              "GOPR0122": {
+                "pairs": 33,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 1,
+                  "delta_pp": -3.0303030303030276
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0604": {
+                "pairs": 23,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0605": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 1,
+                  "delta_pp": 0.0
+                }
+              },
+              "GOPR0606": {
+                "pairs": 14,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 7.14285714285714
+                }
+              },
+              "GOPR0607": {
+                "pairs": 3,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP010607": {
+                "pairs": 9,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP020607": {
+                "pairs": 5,
+                "R@1": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "R@5": {
+                  "gains": 0,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              },
+              "GP030176": {
+                "pairs": 10,
+                "R@1": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                },
+                "R@5": {
+                  "gains": 1,
+                  "losses": 0,
+                  "delta_pp": 9.999999999999998
+                }
+              }
+            }
+          }
+        },
+        "weather_macro_delta_pp": {
+          "R@1": -0.19339622641509624,
+          "R@5": 1.2216981132075477
+        }
+      }
+    }
+  },
+  "interaction_delta_pp": {
+    "global": {
+      "R@1": -0.7358490566037741,
+      "R@5": -0.7358490566037736
+    },
+    "per_condition": {
+      "R@1": -0.735849056603774,
+      "R@5": 0.22169811320754707
+    }
+  },
+  "example_selection": "Median absolute rank change among the samples meeting each case criterion.",
+  "examples": [
+    {
+      "case": "Night: added edges recover Top-5",
+      "condition": "night",
+      "sequence": "GOPR0351",
+      "query": "night/val/GOPR0351/GOPR0351_frame_000039_rgb_anon.png",
+      "reference": "night/val_ref/GOPR0351/GOPR0351_frame_000039_rgb_ref_anon.png",
+      "before_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000754_rgb_ref_anon.png",
+      "after_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000761_rgb_ref_anon.png",
+      "before_rank": 7,
+      "after_rank": 3
+    },
+    {
+      "case": "Night: added edges lose Top-1",
+      "condition": "night",
+      "sequence": "GOPR0356",
+      "query": "night/val/GOPR0356/GOPR0356_frame_000467_rgb_anon.png",
+      "reference": "night/val_ref/GOPR0356/GOPR0356_frame_000467_rgb_ref_anon.png",
+      "before_top1": "night/val_ref/GOPR0356/GOPR0356_frame_000467_rgb_ref_anon.png",
+      "after_top1": "night/val_ref/GOPR0356/GOPR0356_frame_000470_rgb_ref_anon.png",
+      "before_rank": 1,
+      "after_rank": 2
+    },
+    {
+      "case": "Masking recovers Top-1",
+      "condition": "night",
+      "sequence": "GOPR0351",
+      "query": "night/val/GOPR0351/GOPR0351_frame_000143_rgb_anon.png",
+      "reference": "night/val_ref/GOPR0351/GOPR0351_frame_000143_rgb_ref_anon.png",
+      "before_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000141_rgb_ref_anon.png",
+      "after_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000143_rgb_ref_anon.png",
+      "before_rank": 2,
+      "after_rank": 1
+    },
+    {
+      "case": "Masking loses Top-1",
+      "condition": "snow",
+      "sequence": "GOPR0604",
+      "query": "snow/val/GOPR0604/GOPR0604_frame_000439_rgb_anon.png",
+      "reference": "snow/val_ref/GOPR0604/GOPR0604_frame_000439_rgb_ref_anon.png",
+      "before_top1": "snow/val_ref/GOPR0604/GOPR0604_frame_000439_rgb_ref_anon.png",
+      "after_top1": "rain/val_ref/GP020402/GP020402_frame_000904_rgb_ref_anon.png",
+      "before_rank": 1,
+      "after_rank": 2
+    }
+  ]
+}
