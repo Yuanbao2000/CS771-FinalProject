@@ -1,0 +1,610 @@
+{
+  "pairs_sha256": "3b6f7102fd8359b9da5afe1fc0cd84b0fb96fc12c871e2fdcd06eb7dbee52712",
+  "checkpoint_sha256": {
+    "rgb": "6a9cbf0978c3cf2afa5c8501aeae03907e15eda14ecbd493695be4ea6701e87b",
+    "canny": "4b5313cc9079e00cda5f172be2d74970bbc3c074503c1ac232c2b4020e83d48b"
+  },
+  "canny_before_resize": false,
+  "device": "cuda",
+  "train_pairs_for_centering": 1600,
+  "validation_pairs": 406,
+  "canny_weight": 0.2,
+  "main_method": "concat_canny_centered",
+  "concat_vs_score_fusion_max_abs_error": 6.439293542825908e-15,
+  "concat_vs_score_fusion_rank_changes": {
+    "global": 0,
+    "per_condition": 0
+  },
+  "metrics": {
+    "rgb": {
+      "global": {
+        "fog": {
+          "R@1": 74.0,
+          "R@5": 91.0
+        },
+        "night": {
+          "R@1": 56.60377358490566,
+          "R@5": 78.30188679245283
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "snow": {
+          "R@1": 62.0,
+          "R@5": 82.0
+        },
+        "mean": {
+          "R@1": 69.65094339622641,
+          "R@5": 87.0754716981132
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "night": {
+          "R@1": 68.86792452830188,
+          "R@5": 87.73584905660378
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 99.0
+        },
+        "snow": {
+          "R@1": 78.0,
+          "R@5": 92.0
+        },
+        "mean": {
+          "R@1": 80.96698113207547,
+          "R@5": 93.93396226415095
+        }
+      }
+    },
+    "canny": {
+      "global": {
+        "fog": {
+          "R@1": 6.0,
+          "R@5": 14.000000000000002
+        },
+        "night": {
+          "R@1": 1.8867924528301887,
+          "R@5": 5.660377358490567
+        },
+        "rain": {
+          "R@1": 44.0,
+          "R@5": 65.0
+        },
+        "snow": {
+          "R@1": 6.0,
+          "R@5": 22.0
+        },
+        "mean": {
+          "R@1": 14.471698113207548,
+          "R@5": 26.66509433962264
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 13.0,
+          "R@5": 37.0
+        },
+        "night": {
+          "R@1": 3.7735849056603774,
+          "R@5": 16.037735849056602
+        },
+        "rain": {
+          "R@1": 45.0,
+          "R@5": 71.0
+        },
+        "snow": {
+          "R@1": 16.0,
+          "R@5": 31.0
+        },
+        "mean": {
+          "R@1": 19.443396226415096,
+          "R@5": 38.759433962264154
+        }
+      }
+    },
+    "rgb_centered": {
+      "global": {
+        "fog": {
+          "R@1": 76.0,
+          "R@5": 89.0
+        },
+        "night": {
+          "R@1": 56.60377358490566,
+          "R@5": 79.24528301886792
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "snow": {
+          "R@1": 60.0,
+          "R@5": 81.0
+        },
+        "mean": {
+          "R@1": 69.65094339622641,
+          "R@5": 86.56132075471697
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "night": {
+          "R@1": 69.81132075471697,
+          "R@5": 88.67924528301887
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 99.0
+        },
+        "snow": {
+          "R@1": 78.0,
+          "R@5": 91.0
+        },
+        "mean": {
+          "R@1": 81.20283018867924,
+          "R@5": 93.91981132075472
+        }
+      }
+    },
+    "canny_centered": {
+      "global": {
+        "fog": {
+          "R@1": 7.000000000000001,
+          "R@5": 14.000000000000002
+        },
+        "night": {
+          "R@1": 1.8867924528301887,
+          "R@5": 11.320754716981133
+        },
+        "rain": {
+          "R@1": 44.0,
+          "R@5": 62.0
+        },
+        "snow": {
+          "R@1": 9.0,
+          "R@5": 24.0
+        },
+        "mean": {
+          "R@1": 15.471698113207548,
+          "R@5": 27.830188679245282
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 18.0,
+          "R@5": 43.0
+        },
+        "night": {
+          "R@1": 4.716981132075472,
+          "R@5": 17.92452830188679
+        },
+        "rain": {
+          "R@1": 46.0,
+          "R@5": 72.0
+        },
+        "snow": {
+          "R@1": 19.0,
+          "R@5": 41.0
+        },
+        "mean": {
+          "R@1": 21.92924528301887,
+          "R@5": 43.4811320754717
+        }
+      }
+    },
+    "concat": {
+      "global": {
+        "fog": {
+          "R@1": 74.0,
+          "R@5": 91.0
+        },
+        "night": {
+          "R@1": 56.60377358490566,
+          "R@5": 78.30188679245283
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "snow": {
+          "R@1": 62.0,
+          "R@5": 82.0
+        },
+        "mean": {
+          "R@1": 69.65094339622641,
+          "R@5": 87.0754716981132
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 97.0
+        },
+        "night": {
+          "R@1": 68.86792452830188,
+          "R@5": 87.73584905660378
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 99.0
+        },
+        "snow": {
+          "R@1": 78.0,
+          "R@5": 92.0
+        },
+        "mean": {
+          "R@1": 80.96698113207547,
+          "R@5": 93.93396226415095
+        }
+      }
+    },
+    "concat_canny_centered": {
+      "global": {
+        "fog": {
+          "R@1": 74.0,
+          "R@5": 91.0
+        },
+        "night": {
+          "R@1": 52.83018867924528,
+          "R@5": 83.9622641509434
+        },
+        "rain": {
+          "R@1": 88.0,
+          "R@5": 98.0
+        },
+        "snow": {
+          "R@1": 62.0,
+          "R@5": 84.0
+        },
+        "mean": {
+          "R@1": 69.20754716981132,
+          "R@5": 89.24056603773585
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 88.0,
+          "R@5": 97.0
+        },
+        "night": {
+          "R@1": 65.09433962264151,
+          "R@5": 87.73584905660378
+        },
+        "rain": {
+          "R@1": 94.0,
+          "R@5": 100.0
+        },
+        "snow": {
+          "R@1": 74.0,
+          "R@5": 93.0
+        },
+        "mean": {
+          "R@1": 80.27358490566039,
+          "R@5": 94.43396226415095
+        }
+      }
+    },
+    "concat_both_centered": {
+      "global": {
+        "fog": {
+          "R@1": 74.0,
+          "R@5": 91.0
+        },
+        "night": {
+          "R@1": 53.77358490566038,
+          "R@5": 85.84905660377359
+        },
+        "rain": {
+          "R@1": 89.0,
+          "R@5": 98.0
+        },
+        "snow": {
+          "R@1": 63.0,
+          "R@5": 85.0
+        },
+        "mean": {
+          "R@1": 69.9433962264151,
+          "R@5": 89.9622641509434
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "R@1": 85.0,
+          "R@5": 98.0
+        },
+        "night": {
+          "R@1": 66.98113207547169,
+          "R@5": 91.50943396226415
+        },
+        "rain": {
+          "R@1": 95.0,
+          "R@5": 100.0
+        },
+        "snow": {
+          "R@1": 79.0,
+          "R@5": 93.0
+        },
+        "mean": {
+          "R@1": 81.49528301886792,
+          "R@5": 95.62735849056604
+        }
+      }
+    }
+  },
+  "top1_changes_vs_rgb": {
+    "rgb": {
+      "global": {
+        "fog": {
+          "gains": 0,
+          "losses": 0
+        },
+        "night": {
+          "gains": 0,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 0,
+          "losses": 0
+        },
+        "night": {
+          "gains": 0,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "canny": {
+      "global": {
+        "fog": {
+          "gains": 1,
+          "losses": 69
+        },
+        "night": {
+          "gains": 1,
+          "losses": 59
+        },
+        "rain": {
+          "gains": 2,
+          "losses": 44
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 56
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 2,
+          "losses": 75
+        },
+        "night": {
+          "gains": 1,
+          "losses": 70
+        },
+        "rain": {
+          "gains": 2,
+          "losses": 48
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 62
+        }
+      }
+    },
+    "rgb_centered": {
+      "global": {
+        "fog": {
+          "gains": 2,
+          "losses": 0
+        },
+        "night": {
+          "gains": 0,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 1,
+          "losses": 3
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 2,
+          "losses": 2
+        },
+        "night": {
+          "gains": 1,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "canny_centered": {
+      "global": {
+        "fog": {
+          "gains": 2,
+          "losses": 69
+        },
+        "night": {
+          "gains": 0,
+          "losses": 58
+        },
+        "rain": {
+          "gains": 2,
+          "losses": 44
+        },
+        "snow": {
+          "gains": 1,
+          "losses": 54
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 3,
+          "losses": 71
+        },
+        "night": {
+          "gains": 1,
+          "losses": 69
+        },
+        "rain": {
+          "gains": 3,
+          "losses": 48
+        },
+        "snow": {
+          "gains": 1,
+          "losses": 60
+        }
+      }
+    },
+    "concat": {
+      "global": {
+        "fog": {
+          "gains": 0,
+          "losses": 0
+        },
+        "night": {
+          "gains": 0,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 0,
+          "losses": 0
+        },
+        "night": {
+          "gains": 0,
+          "losses": 0
+        },
+        "rain": {
+          "gains": 0,
+          "losses": 0
+        },
+        "snow": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "concat_canny_centered": {
+      "global": {
+        "fog": {
+          "gains": 4,
+          "losses": 4
+        },
+        "night": {
+          "gains": 2,
+          "losses": 6
+        },
+        "rain": {
+          "gains": 4,
+          "losses": 2
+        },
+        "snow": {
+          "gains": 4,
+          "losses": 4
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 7,
+          "losses": 5
+        },
+        "night": {
+          "gains": 4,
+          "losses": 8
+        },
+        "rain": {
+          "gains": 5,
+          "losses": 2
+        },
+        "snow": {
+          "gains": 1,
+          "losses": 5
+        }
+      }
+    },
+    "concat_both_centered": {
+      "global": {
+        "fog": {
+          "gains": 4,
+          "losses": 4
+        },
+        "night": {
+          "gains": 1,
+          "losses": 4
+        },
+        "rain": {
+          "gains": 4,
+          "losses": 1
+        },
+        "snow": {
+          "gains": 4,
+          "losses": 3
+        }
+      },
+      "per_condition": {
+        "fog": {
+          "gains": 6,
+          "losses": 7
+        },
+        "night": {
+          "gains": 5,
+          "losses": 7
+        },
+        "rain": {
+          "gains": 5,
+          "losses": 1
+        },
+        "snow": {
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

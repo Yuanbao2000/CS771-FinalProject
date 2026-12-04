@@ -38,9 +38,9 @@ class GeM(nn.Module):
 
 
 class Descriptor(nn.Module):
-    def __init__(self):
+    def __init__(self, weights=models.ResNet50_Weights.IMAGENET1K_V1):
         super().__init__()
-        r = models.resnet50(weights=models.ResNet50_Weights.IMAGENET1K_V1)
+        r = models.resnet50(weights=weights)
         self.backbone = nn.Sequential(*list(r.children())[:-2])
         self.pool = GeM()
 
@@ -49,10 +49,15 @@ class Descriptor(nn.Module):
 
 
 class Images(Dataset):
-    def __init__(self, paths, size):
+    def __init__(self, paths, size, input_transform=None, transform_before_resize=False):
         self.paths = paths
+        resize = transforms.Resize(size)
+        image_steps = [resize]
+        if input_transform is not None:
+            image_steps = ([input_transform, resize] if transform_before_resize
+                           else [resize, input_transform])
         self.tf = transforms.Compose([
-            transforms.Resize(size),
+            *image_steps,
             transforms.ToTensor(),
             transforms.Normalize([0.485, 0.456, 0.406], [0.229, 0.224, 0.225]),
         ])
@@ -65,8 +70,10 @@ class Images(Dataset):
 
 
 @torch.no_grad()
-def extract(model, paths, size, bs, workers, device):
-    loader = DataLoader(Images(paths, size), batch_size=bs, num_workers=workers)
+def extract(model, paths, size, bs, workers, device, input_transform=None,
+            *, transform_before_resize=False):
+    dataset = Images(paths, size, input_transform, transform_before_resize)
+    loader = DataLoader(dataset, batch_size=bs, num_workers=workers)
     feats = []
     for x in loader:
         feats.append(model(x.to(device)).cpu())
