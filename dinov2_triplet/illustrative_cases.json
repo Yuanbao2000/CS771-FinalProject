@@ -1,0 +1,46 @@
+[
+  {
+    "condition": "fog",
+    "query": "fog/val/GP010476/GP010476_frame_000014_rgb_anon.png",
+    "reference": "fog/val_ref/GP010476/GP010476_frame_000014_rgb_ref_anon.png",
+    "before_top1": "rain/val_ref/GP020402/GP020402_frame_000809_rgb_ref_anon.png",
+    "after_top1": "fog/val_ref/GP010476/GP010476_frame_000014_rgb_ref_anon.png",
+    "before_rank": 42,
+    "after_rank": 1,
+    "label": "Recovered exact match",
+    "visual_observation": "The frozen result shows a different road. The fine-tuned result matches the paired view with overhead wires and the right-side building."
+  },
+  {
+    "condition": "night",
+    "query": "night/val/GOPR0351/GOPR0351_frame_000745_rgb_anon.png",
+    "reference": "night/val_ref/GOPR0351/GOPR0351_frame_000745_rgb_ref_anon.png",
+    "before_top1": "snow/val_ref/GOPR0122/GOPR0122_frame_000049_rgb_ref_anon.png",
+    "after_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000748_rgb_ref_anon.png",
+    "before_rank": 35,
+    "after_rank": 2,
+    "label": "Nearby frame ranked first",
+    "visual_observation": "The fine-tuned result shows the same curved tram tracks in the paired reference's folder, with a filename frame ID three higher."
+  },
+  {
+    "condition": "rain",
+    "query": "rain/val/GOPR0402/GOPR0402_frame_000154_rgb_anon.png",
+    "reference": "rain/val_ref/GOPR0402/GOPR0402_frame_000154_rgb_ref_anon.png",
+    "before_top1": "rain/val_ref/GOPR0402/GOPR0402_frame_000154_rgb_ref_anon.png",
+    "after_top1": "rain/val_ref/GOPR0400/GOPR0400_frame_000094_rgb_ref_anon.png",
+    "before_rank": 1,
+    "after_rank": 3,
+    "label": "Regression",
+    "visual_observation": "The fine-tuned result is from another rain sequence. Both references show roadside trees and lamp posts."
+  },
+  {
+    "condition": "snow",
+    "query": "snow/val/GOPR0122/GOPR0122_frame_000049_rgb_anon.png",
+    "reference": "snow/val_ref/GOPR0122/GOPR0122_frame_000049_rgb_ref_anon.png",
+    "before_top1": "snow/val_ref/GOPR0606/GOPR0606_frame_000202_rgb_ref_anon.png",
+    "after_top1": "night/val_ref/GOPR0351/GOPR0351_frame_000061_rgb_ref_anon.png",
+    "before_rank": 289,
+    "after_rank": 2,
+    "label": "Persistent error",
+    "visual_observation": "The fine-tuned result and paired reference show similar tram tracks and a tower. The reference PNGs and their decoded pixel contents differ."
+  }
+]

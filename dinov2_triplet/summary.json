@@ -1,0 +1,166 @@
+{
+  "split": "val",
+  "relaxed_metric": "same reference folder and frame ID within 20; a filename proxy",
+  "before": {
+    "file": "retrieval_analysis/results/predictions.json",
+    "model": "dinov2"
+  },
+  "after": {
+    "file": "retrieval_analysis/results/dinov2_triplet/predictions.json",
+    "model": "flat"
+  },
+  "results": {
+    "fog": {
+      "queries": 100,
+      "outcomes": {
+        "both_correct": 52,
+        "recovered": 34,
+        "both_wrong": 14
+      },
+      "top1_errors": {
+        "before": {
+          "other_condition_group": 40,
+          "same_sequence_other_frame": 3,
+          "other_sequence_same_condition_group": 1,
+          "nearby_frame_id": 4
+        },
+        "after": {
+          "other_condition_group": 10,
+          "same_sequence_other_frame": 1,
+          "other_sequence_same_condition_group": 2,
+          "nearby_frame_id": 1
+        }
+      },
+      "before_strict_r1": 52.0,
+      "before_relaxed_r1": 56.0,
+      "before_strict_r5": 78.0,
+      "before_relaxed_r5": 82.0,
+      "after_strict_r1": 86.0,
+      "after_relaxed_r1": 87.0,
+      "after_strict_r5": 99.0,
+      "after_relaxed_r5": 99.0
+    },
+    "night": {
+      "queries": 106,
+      "outcomes": {
+        "both_wrong": 33,
+        "both_correct": 40,
+        "recovered": 31,
+        "regressed": 2
+      },
+      "top1_errors": {
+        "before": {
+          "other_condition_group": 44,
+          "nearby_frame_id": 13,
+          "same_sequence_other_frame": 7
+        },
+        "after": {
+          "other_condition_group": 21,
+          "nearby_frame_id": 13,
+          "same_sequence_other_frame": 1
+        }
+      },
+      "before_strict_r1": 39.62264150943396,
+      "before_relaxed_r1": 51.886792452830186,
+      "before_strict_r5": 71.69811320754717,
+      "before_relaxed_r5": 87.73584905660377,
+      "after_strict_r1": 66.98113207547169,
+      "after_relaxed_r1": 79.24528301886792,
+      "after_strict_r5": 98.11320754716981,
+      "after_relaxed_r5": 100.0
+    },
+    "rain": {
+      "queries": 100,
+      "outcomes": {
+        "both_correct": 68,
+        "both_wrong": 11,
+        "recovered": 18,
+        "regressed": 3
+      },
+      "top1_errors": {
+        "before": {
+          "other_sequence_same_condition_group": 9,
+          "other_condition_group": 12,
+          "same_sequence_other_frame": 4,
+          "nearby_frame_id": 4
+        },
+        "after": {
+          "other_sequence_same_condition_group": 2,
+          "other_condition_group": 8,
+          "nearby_frame_id": 3,
+          "same_sequence_other_frame": 1
+        }
+      },
+      "before_strict_r1": 71.0,
+      "before_relaxed_r1": 75.0,
+      "before_strict_r5": 85.0,
+      "before_relaxed_r5": 85.0,
+      "after_strict_r1": 86.0,
+      "after_relaxed_r1": 89.0,
+      "after_strict_r5": 98.0,
+      "after_relaxed_r5": 99.0
+    },
+    "snow": {
+      "queries": 100,
+      "outcomes": {
+        "both_wrong": 26,
+        "recovered": 38,
+        "both_correct": 34,
+        "regressed": 2
+      },
+      "top1_errors": {
+        "before": {
+          "other_condition_group": 35,
+          "other_sequence_same_condition_group": 21,
+          "same_sequence_other_frame": 2,
+          "nearby_frame_id": 6
+        },
+        "after": {
+          "other_condition_group": 14,
+          "same_sequence_other_frame": 1,
+          "other_sequence_same_condition_group": 9,
+          "nearby_frame_id": 4
+        }
+      },
+      "before_strict_r1": 36.0,
+      "before_relaxed_r1": 42.0,
+      "before_strict_r5": 56.0,
+      "before_relaxed_r5": 61.0,
+      "after_strict_r1": 72.0,
+      "after_relaxed_r1": 76.0,
+      "after_strict_r5": 95.0,
+      "after_relaxed_r5": 98.0
+    },
+    "all": {
+      "queries": 406,
+      "outcomes": {
+        "both_correct": 194,
+        "recovered": 121,
+        "both_wrong": 84,
+        "regressed": 7
+      },
+      "top1_errors": {
+        "before": {
+          "other_condition_group": 131,
+          "same_sequence_other_frame": 16,
+          "other_sequence_same_condition_group": 31,
+          "nearby_frame_id": 27
+        },
+        "after": {
+          "other_condition_group": 53,
+          "same_sequence_other_frame": 4,
+          "other_sequence_same_condition_group": 13,
+          "nearby_frame_id": 21
+        }
+      },
+      "before_strict_r1": 49.50738916256157,
+      "before_relaxed_r1": 56.1576354679803,
+      "before_strict_r5": 72.66009852216749,
+      "before_relaxed_r5": 79.06403940886699,
+      "after_strict_r1": 77.58620689655173,
+      "after_relaxed_r1": 82.75862068965517,
+      "after_strict_r5": 97.53694581280789,
+      "after_relaxed_r5": 99.01477832512315
+    }
+  }
+}
