@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "split": "val",
+    "pairs_sha256": "3b6f7102fd8359b9da5afe1fc0cd84b0fb96fc12c871e2fdcd06eb7dbee52712",
+    "night_queries": 106,
+    "global_references": 406,
+    "per_condition_references": 106,
+    "model": "frozen ImageNet-1K V1 ResNet-50 + GeM",
+    "query_gamma": 0.6,
+    "canny_thresholds": [100, 200],
+    "reference_preprocessing": "Canny without brightening"
+  },
+  "metrics_percent": {
+    "canny": {
+      "global_gallery": {"R@1": 0.943396, "R@5": 4.716981},
+      "per_condition_gallery": {"R@1": 1.886792, "R@5": 12.264151}
+    },
+    "brightened_query_canny": {
+      "global_gallery": {"R@1": 0.943396, "R@5": 8.490566},
+      "per_condition_gallery": {"R@1": 2.830189, "R@5": 16.037735}
+    }
+  },
+  "global_paired_outcomes": {
+    "top_1": {"both_correct": 1, "recovered": 0, "regressed": 0, "both_wrong": 105},
+    "top_5": {"both_correct": 3, "recovered": 6, "regressed": 2, "both_wrong": 95}
+  },
+  "median_query_edge_percent": {
+    "canny": 0.9738498263888888,
+    "brightened_query_canny": 1.0643853081597223
+  },
+  "global_rank_examples": [
+    {
+      "query": "night/val/GOPR0356/GOPR0356_frame_000336_rgb_anon.png",
+      "ref": "night/val_ref/GOPR0356/GOPR0356_frame_000336_rgb_ref_anon.png",
+      "canny_rank": 100,
+      "brightened_canny_rank": 3
+    },
+    {
+      "query": "night/val/GOPR0351/GOPR0351_frame_000053_rgb_anon.png",
+      "ref": "night/val_ref/GOPR0351/GOPR0351_frame_000053_rgb_ref_anon.png",
+      "canny_rank": 3,
+      "brightened_canny_rank": 8
+    }
+  ]
+}
