@@ -1,16 +1,3 @@
-"""RGB baseline: ImageNet-pretrained ResNet-50 + GeM, no fine-tuning.
-
-For every adverse-weather query, rank the reference (normal-weather) images
-by cosine similarity and report Recall@1 / Recall@5. The correct answer for
-query i is its own paired reference image i.
-
-Usage:
-    python3 eval_baseline.py --root ~/data/rgb_anon --pairs pairs.csv --split val
-
-Two galleries are reported:
-  per-condition : refs of the same weather only (e.g. fog queries vs fog refs)
-  global        : refs of all four weathers pooled together (harder)
-"""
 import argparse
 import csv
 import json
@@ -49,8 +36,10 @@ class Descriptor(nn.Module):
 
 
 class Images(Dataset):
-    def __init__(self, paths, size, input_transform=None, transform_before_resize=False):
+    def __init__(self, paths, size, input_transform=None, transform_before_resize=False,
+                 path_transform=None):
         self.paths = paths
+        self.path_transform = path_transform
         resize = transforms.Resize(size)
         image_steps = [resize]
         if input_transform is not None:
@@ -66,13 +55,18 @@ class Images(Dataset):
         return len(self.paths)
 
     def __getitem__(self, i):
-        return self.tf(Image.open(self.paths[i]).convert("RGB"))
+        path = self.paths[i]
+        with Image.open(path) as source:
+            image = source.convert("RGB")
+        if self.path_transform is not None:
+            return self.path_transform(image, path)
+        return self.tf(image)
 
 
 @torch.no_grad()
 def extract(model, paths, size, bs, workers, device, input_transform=None,
-            *, transform_before_resize=False):
-    dataset = Images(paths, size, input_transform, transform_before_resize)
+            *, transform_before_resize=False, path_transform=None):
+    dataset = Images(paths, size, input_transform, transform_before_resize, path_transform)
     loader = DataLoader(dataset, batch_size=bs, num_workers=workers)
     feats = []
     for x in loader:
@@ -81,10 +75,9 @@ def extract(model, paths, size, bs, workers, device, input_transform=None,
 
 
 def recall(q, r, ks=(1, 5)):
-    """q[i] and r[i] are a true pair. Returns {k: recall in %}."""
     sim = q @ r.T
     pos = sim.diag().unsqueeze(1)
-    rank = (sim > pos).sum(1)  # number of refs scoring strictly higher
+    rank = (sim > pos).sum(1)
     return {k: (rank < k).float().mean().item() * 100 for k in ks}
 
 
@@ -120,7 +113,6 @@ def main():
         idx = [i for i, x in enumerate(conds) if x == c]
         results["per_condition_gallery"][c] = recall(q[idx], r[idx])
 
-        # global gallery: this condition's queries against ALL refs
         sim = q[idx] @ r.T
         pos = sim[torch.arange(len(idx)), torch.tensor(idx)].unsqueeze(1)
         rank = (sim > pos).sum(1)
@@ -136,7 +128,6 @@ def main():
         for c in CONDITIONS + ["mean"]:
             print(f"{c:8s} {vals[c][1]:7.1f} {vals[c][5]:7.1f}")
 
-    # JSON keys must be strings
     out = {n: {c: {f"R@{k}": v for k, v in d.items()} for c, d in vals.items()}
            for n, vals in results.items()}
     with open(args.out, "w") as f:
