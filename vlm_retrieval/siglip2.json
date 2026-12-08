@@ -1,0 +1,74 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+  "pairs_sha256": "3b6f7102fd8359b9da5afe1fc0cd84b0fb96fc12c871e2fdcd06eb7dbee52712",
+  "query_count": 406,
+  "unique_images_encoded": 812,
+  "preprocessing": {
+    "size": {
+      "height": 224,
+      "width": 224
+    },
+    "resample": 2,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "feature_precision": "torch.float32",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "device": "cpu",
+  "results": {
+    "global_gallery": {
+      "fog": {
+        "R@1": 29.0,
+        "R@5": 54.0
+      },
+      "night": {
+        "R@1": 18.867924528301888,
+        "R@5": 48.113207547169814
+      },
+      "rain": {
+        "R@1": 54.0,
+        "R@5": 75.0
+      },
+      "snow": {
+        "R@1": 16.0,
+        "R@5": 33.0
+      },
+      "mean": {
+        "R@1": 29.46698113207547,
+        "R@5": 52.528301886792455
+      }
+    },
+    "per_condition_gallery": {
+      "fog": {
+        "R@1": 58.0,
+        "R@5": 80.0
+      },
+      "night": {
+        "R@1": 23.58490566037736,
+        "R@5": 54.716981132075475
+      },
+      "rain": {
+        "R@1": 56.0,
+        "R@5": 79.0
+      },
+      "snow": {
+        "R@1": 20.0,
+        "R@5": 51.0
+      },
+      "mean": {
+        "R@1": 39.39622641509434,
+        "R@5": 66.17924528301887
+      }
+    }
+  }
+}

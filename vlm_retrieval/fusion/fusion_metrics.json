@@ -1,0 +1,469 @@
+{
+  "split": "existing ACDC validation queries, leave-one-query-recording-out",
+  "queries_sha256": "aeb5e59a5af9b55f5f36667d39cd2cde1d29646c7192a0c7bbc03a52b7928117",
+  "candidates_sha256": "843060ea4e9209565f8306eec838e828756ab823e696dc564e9cc8528521e067",
+  "query_count": 406,
+  "recording_count": 14,
+  "weight_grid": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "weather_prior_queries": 12,
+  "fold_decisions": {
+    "0122": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 67,
+          "switch_weight": 0.0,
+          "blend_weight": 0.375
+        }
+      }
+    },
+    "0176": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 90,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0351": {
+      "global_weight": 0.625,
+      "weather": {
+        "night": {
+          "training_queries": 50,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0356": {
+      "global_weight": 0.625,
+      "weather": {
+        "night": {
+          "training_queries": 56,
+          "switch_weight": 1.0,
+          "blend_weight": 1.0
+        }
+      }
+    },
+    "0400": {
+      "global_weight": 0.625,
+      "weather": {
+        "rain": {
+          "training_queries": 82,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0402": {
+      "global_weight": 0.625,
+      "weather": {
+        "rain": {
+          "training_queries": 33,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0475": {
+      "global_weight": 0.625,
+      "weather": {
+        "fog": {
+          "training_queries": 78,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0476": {
+      "global_weight": 0.625,
+      "weather": {
+        "fog": {
+          "training_queries": 22,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0571": {
+      "global_weight": 0.625,
+      "weather": {
+        "rain": {
+          "training_queries": 98,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0572": {
+      "global_weight": 0.625,
+      "weather": {
+        "rain": {
+          "training_queries": 87,
+          "switch_weight": 0.0,
+          "blend_weight": 0.0
+        }
+      }
+    },
+    "0604": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 77,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0605": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 97,
+          "switch_weight": 0.0,
+          "blend_weight": 0.375
+        }
+      }
+    },
+    "0606": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 86,
+          "switch_weight": 0.0,
+          "blend_weight": 0.625
+        }
+      }
+    },
+    "0607": {
+      "global_weight": 0.625,
+      "weather": {
+        "snow": {
+          "training_queries": 83,
+          "switch_weight": 0.0,
+          "blend_weight": 0.375
+        }
+      }
+    }
+  },
+  "results": {
+    "dinov2": {
+      "metrics": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 99.0,
+          "MRR@5": 91.66666666666666
+        },
+        "night": {
+          "R@1": 66.98113207547169,
+          "R@5": 98.11320754716981,
+          "MRR@5": 80.45597484276729
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 98.0,
+          "MRR@5": 91.25
+        },
+        "snow": {
+          "R@1": 72.0,
+          "R@5": 95.0,
+          "MRR@5": 82.19999999999999
+        },
+        "mean": {
+          "R@1": 77.74528301886792,
+          "R@5": 97.52830188679245,
+          "MRR@5": 86.39316037735848
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "night": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "rain": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "all": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        }
+      }
+    },
+    "qwen_static": {
+      "metrics": {
+        "fog": {
+          "R@1": 76.0,
+          "R@5": 99.0,
+          "MRR@5": 85.91666666666666
+        },
+        "night": {
+          "R@1": 76.41509433962264,
+          "R@5": 98.11320754716981,
+          "MRR@5": 85.36163522012579
+        },
+        "rain": {
+          "R@1": 76.0,
+          "R@5": 98.0,
+          "MRR@5": 85.15
+        },
+        "snow": {
+          "R@1": 56.00000000000001,
+          "R@5": 95.0,
+          "MRR@5": 72.45
+        },
+        "mean": {
+          "R@1": 71.10377358490567,
+          "R@5": 97.52830188679245,
+          "MRR@5": 82.2195754716981
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 5,
+          "lost_top1": 15
+        },
+        "night": {
+          "gained_top1": 18,
+          "lost_top1": 8
+        },
+        "rain": {
+          "gained_top1": 5,
+          "lost_top1": 15
+        },
+        "snow": {
+          "gained_top1": 7,
+          "lost_top1": 23
+        },
+        "all": {
+          "gained_top1": 35,
+          "lost_top1": 61
+        }
+      }
+    },
+    "fixed_blend": {
+      "metrics": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 99.0,
+          "MRR@5": 91.75
+        },
+        "night": {
+          "R@1": 73.58490566037736,
+          "R@5": 98.11320754716981,
+          "MRR@5": 83.9622641509434
+        },
+        "rain": {
+          "R@1": 85.0,
+          "R@5": 98.0,
+          "MRR@5": 90.95
+        },
+        "snow": {
+          "R@1": 72.0,
+          "R@5": 95.0,
+          "MRR@5": 82.41666666666667
+        },
+        "mean": {
+          "R@1": 79.14622641509433,
+          "R@5": 97.52830188679245,
+          "MRR@5": 87.26973270440251
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 1,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 8,
+          "lost_top1": 1
+        },
+        "rain": {
+          "gained_top1": 0,
+          "lost_top1": 1
+        },
+        "snow": {
+          "gained_top1": 3,
+          "lost_top1": 3
+        },
+        "all": {
+          "gained_top1": 12,
+          "lost_top1": 6
+        }
+      }
+    },
+    "held_out_global_blend": {
+      "metrics": {
+        "fog": {
+          "R@1": 87.0,
+          "R@5": 99.0,
+          "MRR@5": 92.41666666666667
+        },
+        "night": {
+          "R@1": 75.47169811320755,
+          "R@5": 98.11320754716981,
+          "MRR@5": 85.25157232704402
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 98.0,
+          "MRR@5": 90.95
+        },
+        "snow": {
+          "R@1": 74.0,
+          "R@5": 95.0,
+          "MRR@5": 83.16666666666667
+        },
+        "mean": {
+          "R@1": 80.61792452830188,
+          "R@5": 97.52830188679245,
+          "MRR@5": 87.94622641509434
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 2,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 10,
+          "lost_top1": 1
+        },
+        "rain": {
+          "gained_top1": 3,
+          "lost_top1": 3
+        },
+        "snow": {
+          "gained_top1": 6,
+          "lost_top1": 4
+        },
+        "all": {
+          "gained_top1": 21,
+          "lost_top1": 9
+        }
+      }
+    },
+    "held_out_weather_switch": {
+      "metrics": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 99.0,
+          "MRR@5": 91.66666666666666
+        },
+        "night": {
+          "R@1": 65.09433962264151,
+          "R@5": 98.11320754716981,
+          "MRR@5": 79.15094339622641
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 98.0,
+          "MRR@5": 91.25
+        },
+        "snow": {
+          "R@1": 72.0,
+          "R@5": 95.0,
+          "MRR@5": 82.19999999999999
+        },
+        "mean": {
+          "R@1": 77.27358490566039,
+          "R@5": 97.52830188679245,
+          "MRR@5": 86.06690251572326
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "night": {
+          "gained_top1": 5,
+          "lost_top1": 7
+        },
+        "rain": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "all": {
+          "gained_top1": 5,
+          "lost_top1": 7
+        }
+      }
+    },
+    "held_out_weather_blend": {
+      "metrics": {
+        "fog": {
+          "R@1": 87.0,
+          "R@5": 99.0,
+          "MRR@5": 92.41666666666667
+        },
+        "night": {
+          "R@1": 71.69811320754717,
+          "R@5": 98.11320754716981,
+          "MRR@5": 83.00314465408805
+        },
+        "rain": {
+          "R@1": 84.0,
+          "R@5": 98.0,
+          "MRR@5": 89.83333333333333
+        },
+        "snow": {
+          "R@1": 72.0,
+          "R@5": 95.0,
+          "MRR@5": 82.16666666666667
+        },
+        "mean": {
+          "R@1": 78.6745283018868,
+          "R@5": 97.52830188679245,
+          "MRR@5": 86.85495283018868
+        }
+      },
+      "top1_changes": {
+        "fog": {
+          "gained_top1": 2,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 12,
+          "lost_top1": 7
+        },
+        "rain": {
+          "gained_top1": 1,
+          "lost_top1": 3
+        },
+        "snow": {
+          "gained_top1": 4,
+          "lost_top1": 4
+        },
+        "all": {
+          "gained_top1": 19,
+          "lost_top1": 15
+        }
+      }
+    }
+  }
+}

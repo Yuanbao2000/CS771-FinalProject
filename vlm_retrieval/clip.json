@@ -1,0 +1,78 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+  "pairs_sha256": "3b6f7102fd8359b9da5afe1fc0cd84b0fb96fc12c871e2fdcd06eb7dbee52712",
+  "query_count": 406,
+  "unique_images_encoded": 812,
+  "preprocessing": {
+    "size": {
+      "shortest_edge": 224
+    },
+    "resample": 3,
+    "do_center_crop": true,
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ]
+  },
+  "feature_precision": "torch.float32",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "device": "cpu",
+  "results": {
+    "global_gallery": {
+      "fog": {
+        "R@1": 26.0,
+        "R@5": 40.0
+      },
+      "night": {
+        "R@1": 24.528301886792452,
+        "R@5": 50.943396226415096
+      },
+      "rain": {
+        "R@1": 45.0,
+        "R@5": 66.0
+      },
+      "snow": {
+        "R@1": 21.0,
+        "R@5": 35.0
+      },
+      "mean": {
+        "R@1": 29.132075471698112,
+        "R@5": 47.985849056603776
+      }
+    },
+    "per_condition_gallery": {
+      "fog": {
+        "R@1": 42.0,
+        "R@5": 66.0
+      },
+      "night": {
+        "R@1": 34.905660377358494,
+        "R@5": 64.15094339622641
+      },
+      "rain": {
+        "R@1": 47.0,
+        "R@5": 68.0
+      },
+      "snow": {
+        "R@1": 26.0,
+        "R@5": 46.0
+      },
+      "mean": {
+        "R@1": 37.47641509433962,
+        "R@5": 61.0377358490566
+      }
+    }
+  }
+}
