@@ -1,0 +1,536 @@
+{
+  "query_count": 406,
+  "pair_count": 2030,
+  "recording_count": 14,
+  "nearby_frame_errors": 21,
+  "nearby_frame_night_errors": 13,
+  "grounding_status": {
+    "recovered_json": 169,
+    "ok": 572,
+    "no_valid_boxes": 68,
+    "invalid_json": 2
+  },
+  "geometry_metadata": {
+    "shortlist_sha256": "b45cc80a7ce34d21b0ab16bd49dc4a96d5f18adff978ac5dcfc6522f6df1eb8f",
+    "grounding_sha256": "eedcc64a1e9ef555cb280f67c163e23cb7d205e81326b9563b78c397558bc6f3",
+    "matcher": "SuperPoint + LightGlue",
+    "matcher_revision": "5a650c444718caffc2669dc0094cde908f42dd73",
+    "feature_long_edge": 768,
+    "max_keypoints": 1024,
+    "geometry": "USAC_MAGSAC fundamental matrix",
+    "threshold_scaled_pixels": 1.5,
+    "opencv": "4.11.0",
+    "torch": "2.8.0+cu128",
+    "device": "NVIDIA L4"
+  },
+  "qwen_scores_sha256": "843060ea4e9209565f8306eec838e828756ab823e696dc564e9cc8528521e067",
+  "weight_grid": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "fold_weights": {
+    "0122": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.75
+    },
+    "0176": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.75
+    },
+    "0351": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.75
+    },
+    "0356": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0400": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0402": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.75,
+      "shifted_landmarks": 0.75
+    },
+    "0475": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0476": {
+      "whole_image": 0.75,
+      "qwen_landmarks": 0.75,
+      "shifted_landmarks": 0.75
+    },
+    "0571": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0572": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0604": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.625
+    },
+    "0605": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0606": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.875
+    },
+    "0607": {
+      "whole_image": 0.875,
+      "qwen_landmarks": 0.875,
+      "shifted_landmarks": 0.75
+    }
+  },
+  "results": {
+    "dinov2": {
+      "metrics": {
+        "fog": {
+          "R@1": 86.0,
+          "R@5": 99.0,
+          "MRR@5": 91.66666666666666
+        },
+        "night": {
+          "R@1": 66.98113207547169,
+          "R@5": 98.11320754716981,
+          "MRR@5": 80.45597484276729
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 98.0,
+          "MRR@5": 91.25
+        },
+        "snow": {
+          "R@1": 72.0,
+          "R@5": 95.0,
+          "MRR@5": 82.19999999999999
+        },
+        "mean": {
+          "R@1": 77.74528301886792,
+          "R@5": 97.52830188679245,
+          "MRR@5": 86.39316037735848
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 1,
+          "lost_top1": 2
+        },
+        "night": {
+          "gained_top1": 1,
+          "lost_top1": 10
+        },
+        "rain": {
+          "gained_top1": 3,
+          "lost_top1": 3
+        },
+        "snow": {
+          "gained_top1": 4,
+          "lost_top1": 6
+        },
+        "all": {
+          "gained_top1": 9,
+          "lost_top1": 21
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 0,
+      "correct_on_night_nearby_frame_errors": 0
+    },
+    "previous_fusion": {
+      "metrics": {
+        "fog": {
+          "R@1": 87.0,
+          "R@5": 99.0,
+          "MRR@5": 92.41666666666667
+        },
+        "night": {
+          "R@1": 75.47169811320755,
+          "R@5": 98.11320754716981,
+          "MRR@5": 85.25157232704402
+        },
+        "rain": {
+          "R@1": 86.0,
+          "R@5": 98.0,
+          "MRR@5": 90.95
+        },
+        "snow": {
+          "R@1": 74.0,
+          "R@5": 95.0,
+          "MRR@5": 83.16666666666667
+        },
+        "mean": {
+          "R@1": 80.61792452830188,
+          "R@5": 97.52830188679245,
+          "MRR@5": 87.94622641509434
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "night": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "rain": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        },
+        "all": {
+          "gained_top1": 0,
+          "lost_top1": 0
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 5,
+      "correct_on_night_nearby_frame_errors": 4
+    },
+    "whole_image": {
+      "metrics": {
+        "fog": {
+          "R@1": 96.0,
+          "R@5": 99.0,
+          "MRR@5": 97.5
+        },
+        "night": {
+          "R@1": 87.73584905660378,
+          "R@5": 98.11320754716981,
+          "MRR@5": 92.5314465408805
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 98.0,
+          "MRR@5": 94.33333333333334
+        },
+        "snow": {
+          "R@1": 74.0,
+          "R@5": 95.0,
+          "MRR@5": 83.66666666666667
+        },
+        "mean": {
+          "R@1": 87.18396226415095,
+          "R@5": 97.52830188679245,
+          "MRR@5": 92.00786163522012
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 10,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 13,
+          "lost_top1": 0
+        },
+        "rain": {
+          "gained_top1": 6,
+          "lost_top1": 1
+        },
+        "snow": {
+          "gained_top1": 10,
+          "lost_top1": 10
+        },
+        "all": {
+          "gained_top1": 39,
+          "lost_top1": 12
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 15,
+      "correct_on_night_nearby_frame_errors": 10
+    },
+    "qwen_landmarks": {
+      "metrics": {
+        "fog": {
+          "R@1": 96.0,
+          "R@5": 99.0,
+          "MRR@5": 97.5
+        },
+        "night": {
+          "R@1": 85.84905660377359,
+          "R@5": 98.11320754716981,
+          "MRR@5": 91.5880503144654
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 98.0,
+          "MRR@5": 94.33333333333334
+        },
+        "snow": {
+          "R@1": 76.0,
+          "R@5": 95.0,
+          "MRR@5": 84.33333333333334
+        },
+        "mean": {
+          "R@1": 87.2122641509434,
+          "R@5": 97.52830188679245,
+          "MRR@5": 91.93867924528303
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 10,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 13,
+          "lost_top1": 2
+        },
+        "rain": {
+          "gained_top1": 6,
+          "lost_top1": 1
+        },
+        "snow": {
+          "gained_top1": 11,
+          "lost_top1": 9
+        },
+        "all": {
+          "gained_top1": 40,
+          "lost_top1": 13
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 15,
+      "correct_on_night_nearby_frame_errors": 10
+    },
+    "shifted_landmarks": {
+      "metrics": {
+        "fog": {
+          "R@1": 93.0,
+          "R@5": 99.0,
+          "MRR@5": 96.0
+        },
+        "night": {
+          "R@1": 86.79245283018868,
+          "R@5": 98.11320754716981,
+          "MRR@5": 92.13836477987421
+        },
+        "rain": {
+          "R@1": 92.0,
+          "R@5": 98.0,
+          "MRR@5": 94.75
+        },
+        "snow": {
+          "R@1": 74.0,
+          "R@5": 95.0,
+          "MRR@5": 83.41666666666666
+        },
+        "mean": {
+          "R@1": 86.44811320754717,
+          "R@5": 97.52830188679245,
+          "MRR@5": 91.57625786163521
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 10,
+          "lost_top1": 4
+        },
+        "night": {
+          "gained_top1": 15,
+          "lost_top1": 3
+        },
+        "rain": {
+          "gained_top1": 7,
+          "lost_top1": 1
+        },
+        "snow": {
+          "gained_top1": 10,
+          "lost_top1": 10
+        },
+        "all": {
+          "gained_top1": 42,
+          "lost_top1": 18
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 16,
+      "correct_on_night_nearby_frame_errors": 11
+    },
+    "fused_whole_image": {
+      "metrics": {
+        "fog": {
+          "R@1": 91.0,
+          "R@5": 99.0,
+          "MRR@5": 95.0
+        },
+        "night": {
+          "R@1": 87.73584905660378,
+          "R@5": 98.11320754716981,
+          "MRR@5": 92.5314465408805
+        },
+        "rain": {
+          "R@1": 92.0,
+          "R@5": 98.0,
+          "MRR@5": 94.83333333333334
+        },
+        "snow": {
+          "R@1": 76.0,
+          "R@5": 95.0,
+          "MRR@5": 84.5
+        },
+        "mean": {
+          "R@1": 86.68396226415095,
+          "R@5": 97.52830188679245,
+          "MRR@5": 91.71619496855345
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 5,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 13,
+          "lost_top1": 0
+        },
+        "rain": {
+          "gained_top1": 6,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 9,
+          "lost_top1": 7
+        },
+        "all": {
+          "gained_top1": 33,
+          "lost_top1": 8
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 14,
+      "correct_on_night_nearby_frame_errors": 10
+    },
+    "fused_qwen_landmarks": {
+      "metrics": {
+        "fog": {
+          "R@1": 92.0,
+          "R@5": 99.0,
+          "MRR@5": 95.5
+        },
+        "night": {
+          "R@1": 87.73584905660378,
+          "R@5": 98.11320754716981,
+          "MRR@5": 92.5314465408805
+        },
+        "rain": {
+          "R@1": 91.0,
+          "R@5": 98.0,
+          "MRR@5": 94.33333333333334
+        },
+        "snow": {
+          "R@1": 77.0,
+          "R@5": 95.0,
+          "MRR@5": 85.0
+        },
+        "mean": {
+          "R@1": 86.93396226415095,
+          "R@5": 97.52830188679245,
+          "MRR@5": 91.84119496855345
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 6,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 13,
+          "lost_top1": 0
+        },
+        "rain": {
+          "gained_top1": 5,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 9,
+          "lost_top1": 6
+        },
+        "all": {
+          "gained_top1": 33,
+          "lost_top1": 7
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 14,
+      "correct_on_night_nearby_frame_errors": 10
+    },
+    "fused_shifted_landmarks": {
+      "metrics": {
+        "fog": {
+          "R@1": 91.0,
+          "R@5": 99.0,
+          "MRR@5": 95.0
+        },
+        "night": {
+          "R@1": 86.79245283018868,
+          "R@5": 98.11320754716981,
+          "MRR@5": 92.05974842767296
+        },
+        "rain": {
+          "R@1": 92.0,
+          "R@5": 98.0,
+          "MRR@5": 94.75
+        },
+        "snow": {
+          "R@1": 76.0,
+          "R@5": 95.0,
+          "MRR@5": 84.5
+        },
+        "mean": {
+          "R@1": 86.44811320754717,
+          "R@5": 97.52830188679245,
+          "MRR@5": 91.57743710691824
+        }
+      },
+      "changes_vs_previous_fusion": {
+        "fog": {
+          "gained_top1": 5,
+          "lost_top1": 1
+        },
+        "night": {
+          "gained_top1": 13,
+          "lost_top1": 1
+        },
+        "rain": {
+          "gained_top1": 6,
+          "lost_top1": 0
+        },
+        "snow": {
+          "gained_top1": 8,
+          "lost_top1": 6
+        },
+        "all": {
+          "gained_top1": 32,
+          "lost_top1": 8
+        }
+      },
+      "correct_on_original_nearby_frame_errors": 14,
+      "correct_on_night_nearby_frame_errors": 10
+    }
+  }
+}
